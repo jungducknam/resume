@@ -64,7 +64,7 @@ function App() {
           <>
             <Hero onOpenResume={() => setResumeOpen(true)} />
 
-            <Section id="cases" title="대표 사례" intro="운영 데이터를 바꾸기 전에 예상값을 정해 두고 대조한 채점 사례 2건과, 조회 시간을 줄인 사례 2건입니다. 위 채점표와 같은 순서입니다.">
+            <Section id="cases" title="대표 사례" intro="제 담당이 아닌 문제를 팀과 푼 사례 1건, 운영 데이터를 바꾸기 전에 예상값을 정해 두고 대조한 채점 사례 2건, 조회 시간을 줄인 사례 2건입니다. 둘째부터는 위 채점표와 같은 순서입니다.">
               <FeaturedCases />
             </Section>
 
